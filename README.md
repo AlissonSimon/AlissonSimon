@@ -45,12 +45,12 @@ I’m a backend developer working with Java, Spring, and Quarkus. I enjoy contri
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1203](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1203) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
-2. 💪 Opened PR [#1196](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1196) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
-3. 💪 Opened PR [#1195](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1195) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
-4. 💪 Opened PR [#1194](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1194) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
-5. ❗ Opened issue [#1188](https://github.com/quarkiverse/quarkus-google-cloud-services/issues/1188) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
-6. ❗ Opened issue [#1187](https://github.com/quarkiverse/quarkus-google-cloud-services/issues/1187) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
+1. 🗣 Commented on [#1187](https://github.com/quarkiverse/quarkus-google-cloud-services/issues/1187#issuecomment-7349953639) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
+2. 💪 Opened PR [#1231](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1231) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
+3. 💪 Opened PR [#1203](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1203) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
+4. 💪 Opened PR [#1196](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1196) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
+5. 💪 Opened PR [#1195](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1195) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
+6. 💪 Opened PR [#1194](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1194) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
 7. 💪 Opened PR [#1181](https://github.com/quarkiverse/quarkus-google-cloud-services/pull/1181) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
 8. 🗣 Commented on [#65](https://github.com/quarkiverse/quarkus-google-cloud-services/issues/65#issuecomment-6287895735) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
 9. 🗣 Commented on [#105](https://github.com/quarkiverse/quarkus-google-cloud-services/issues/105#issuecomment-6165747338) in [quarkiverse/quarkus-google-cloud-services](https://github.com/quarkiverse/quarkus-google-cloud-services)
